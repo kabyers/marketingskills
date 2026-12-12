@@ -4,29 +4,29 @@ Current versions of all skills. Agents can compare against local versions to che
 
 | Skill | Version | Last Updated |
 |-------|---------|--------------|
-| ab-testing | 2.0.8 | 2026-12-09 |
+| ab-testing | 2.0.9 | 2026-12-11 |
 | ad-creative | 2.13.7 | 2026-12-11 |
-| ai-seo | 2.14.0 | 2026-12-11 |
-| analytics | 2.3.1 | 2026-12-09 |
+| ai-seo | 2.14.1 | 2026-12-11 |
+| analytics | 2.3.2 | 2026-12-11 |
 | aso | 2.1.2 | 2026-12-11 |
-| attribution | 1.2.0 | 2026-12-06 |
+| attribution | 1.2.1 | 2026-12-11 |
 | churn-prevention | 2.0.8 | 2026-12-11 |
 | co-marketing | 2.0.7 | 2026-11-19 |
 | cold-email | 2.3.2 | 2026-12-11 |
 | community-marketing | 2.0.5 | 2026-11-09 |
 | competitor-profiling | 2.1.9 | 2026-11-19 |
 | competitors | 2.3.3 | 2026-11-09 |
-| content-strategy | 2.1.8 | 2026-11-09 |
+| content-strategy | 2.1.9 | 2026-12-11 |
 | conversion-tracking | 1.1.0 | 2026-12-11 |
 | copy-editing | 2.2.4 | 2026-11-09 |
 | copywriting | 2.4.1 | 2026-12-09 |
-| cro | 2.2.0 | 2026-12-11 |
+| cro | 2.2.1 | 2026-12-11 |
 | customer-research | 2.0.9 | 2026-11-23 |
 | directory-submissions | 2.2.2 | 2026-12-11 |
 | emails | 2.2.4 | 2026-12-11 |
 | events | 1.0.5 | 2026-12-11 |
 | free-tools | 2.0.6 | 2026-11-09 |
-| image | 2.0.9 | 2026-12-11 |
+| image | 2.1.0 | 2026-12-11 |
 | influencer-marketing | 1.4.4 | 2026-11-19 |
 | launch | 2.3.0 | 2026-12-06 |
 | lead-magnets | 2.1.5 | 2026-11-11 |
@@ -34,11 +34,11 @@ Current versions of all skills. Agents can compare against local versions to che
 | marketing-council | 1.0.3 | 2026-11-09 |
 | marketing-ideas | 2.0.5 | 2026-11-09 |
 | marketing-loops | 1.9.1 | 2026-11-23 |
-| marketing-plan | 1.2.7 | 2026-12-09 |
+| marketing-plan | 1.2.8 | 2026-12-11 |
 | marketing-psychology | 2.0.3 | 2026-11-09 |
 | offers | 1.0.6 | 2026-11-09 |
-| onboarding | 2.0.7 | 2026-12-11 |
-| ads | 2.8.1 | 2026-12-06 |
+| onboarding | 2.0.8 | 2026-12-11 |
+| ads | 2.8.2 | 2026-12-11 |
 | paywalls | 2.1.5 | 2026-11-19 |
 | popups | 2.0.4 | 2026-11-09 |
 | pricing | 2.1.8 | 2026-12-06 |
@@ -51,14 +51,42 @@ Current versions of all skills. Agents can compare against local versions to che
 | revops | 2.3.0 | 2026-12-11 |
 | sales-enablement | 2.4.4 | 2026-11-17 |
 | schema | 2.0.5 | 2026-11-09 |
-| seo-audit | 2.3.0 | 2026-12-11 |
-| signup | 2.0.3 | 2026-11-09 |
+| seo-audit | 2.3.1 | 2026-12-11 |
+| signup | 2.0.4 | 2026-12-11 |
 | site-architecture | 2.1.3 | 2026-11-09 |
 | sms | 1.1.5 | 2026-12-09 |
-| social | 2.7.0 | 2026-12-06 |
-| video | 2.4.8 | 2026-12-11 |
+| social | 2.7.1 | 2026-12-11 |
+| video | 2.4.9 | 2026-12-11 |
 
 ## Recent Changes
+
+### 2.14.59 (2026-12-11)
+
+Small fixes from the roadmap triage.
+
+- **seo-audit** (2.3.0 → 2.3.1): the detailed checks moved into `technical-seo.md`, `on-page-and-content.md`, and an audit checklist in `international-seo.md`, and a Reference Routing table opens the skill (#406, #1064). SKILL.md went from 499 to 219 lines; no instructions were dropped.
+- **ai-seo** (2.14.0 → 2.14.1): "How AI Search Works" moved to `how-ai-search-works.md` with a routing row, and long references got contents lists (#1064). SKILL.md went from 499 to 442 lines.
+- **analytics** (2.3.1 → 2.3.2), **onboarding** (2.0.7 → 2.0.8), **signup** (2.0.3 → 2.0.4): a check that says which step to go back to when the work fails verification (#1064). **content-strategy** (2.1.8 → 2.1.9) and **cro** (2.2.0 → 2.2.1): contents lists on long references.
+- **attribution** (1.2.0 → 1.2.1): normalize currency, time zone, IDs, and status names before comparing sources; every number carries its source and date range; the readout table gains delta and tolerance columns (#1018).
+- **ads** (2.8.1 → 2.8.2) and **ab-testing** (2.0.8 → 2.0.9): dated Meta change checks (product browsing on existing ads, website promo codes, Product showcase on API-built ads, Threads placements), framed as "audit every new default", and platform-setting changes logged as test confounds (#932).
+- **image** (2.0.9 → 2.1.0): code-built product UI as the alternative when a real screenshot won't work; AI-generated UI is still out (#938).
+- **video** (2.4.8 → 2.4.9): every one-off workflow keeps a `project/` folder of edit sources next to the export (#1075).
+- **social** (2.7.0 → 2.7.1) and **marketing-plan** (1.2.7 → 1.2.8): listening no longer assumes a particular browser tool and warns about logged-in LinkedIn and X browsing; contents lists on long references; marketing-plan's quality bar is a check-and-fix loop and doesn't assume which data tools are connected (#856).
+- **Tools**: a MentionDrop guide for web and Reddit mention monitoring (#430). The Tool Index, the registry's MCP list, and AGENTS.md now list the same 111 MCP tools, and a duplicate manifold-mcp row is gone (#1013, list sync only; vendor re-checks remain).
+
+### 2.14.58 (2026-12-11)
+
+Tools registry batch: 18 new integration guides, most written by the tools' makers and edited for neutrality. No skill changes. Each contributor's commits are merged as they wrote them; edits from review are in the last commit.
+
+- **Competitive intelligence**: ABWatcher, other brands' A/B tests and testing tools (#1179 by @karamanbk); Tapline, YouTube replay heatmaps, with a CLI (#1167 by @bibbycodes).
+- **Social**: Tublish (#1161 by @EitanArbel) and Publora (#1068 by @publora-team) for scheduling; DataXAPI for Chinese platforms' keyword indexes and creator marketplaces (#1020 by @data-x-api).
+- **Creators and events**: hiCreator for finding and vetting creators (#1099 by @Archivev); Attendir and a new Event Promotion category (#1027 by @vladrian).
+- **Ads**: AdKit, campaign management and reporting with changes saved as drafts (#1087 by @jeannen).
+- **SEO and links**: The SEO Agent (#1135 by @jeremy665); SaaSCity's directory dataset (#1078 by @best-directories); WeCookFlow guest post price comparison (#1034 by @WeCookHub); SearchApi live result pages, with a CLI (#1022 by @gabsferreira).
+- **App stores**: ASOScan keyword research and rank tracking (#1077 by @KKitar).
+- **Forms and surveys**: Poptin popups and forms (#1156 by @poptins); QuestionPunk AI-moderated interviews (#1072 by @livejake).
+- **AI content**: CardCrafter Chinese social formats (#1036 by @fan-look); WaveSpeedAI generation models (#1033 by @chengzeyi); Wavegrain slideshows and carousels (#1021 by @destination).
+- **Edits from review**: guides for APIs that also reach LinkedIn or Google Maps (Tapline, SearchApi, DataXAPI) now say not to use those endpoints; feature tours, "recommended" wording, and steps that install a vendor's own skills were cut; WeCookFlow notes the sponsored/nofollow rule for bought links; keys stay out of MCP config files; registry rows were added or moved where missing.
 
 ### 2.14.57 (2026-12-11)
 
